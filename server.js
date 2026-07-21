@@ -68,6 +68,9 @@ app.post('/buat-transaksi', (req, res) => {
             res.status(500).json({ error: error.message });
         });
 });
-
+// Jalur utama untuk mengecek status server
+app.get('/', (req, res) => {
+    res.send("Server Backend Umbass Aktif & Berjalan!");
+});
 // PENTING: Ganti app.listen menjadi module.exports agar bisa dibaca oleh Vercel
 module.exports = app;
